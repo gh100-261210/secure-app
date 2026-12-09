@@ -1,0 +1,15 @@
+{
+  "name": "secure-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable demo app for GH-100 training. Do not deploy.",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "4.17.1",
+    "lodash": "4.17.15"
+  }
+}
